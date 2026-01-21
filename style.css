@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Muli', sans-serif;
+    background-color: #f4f6f8; 
+    color: #343a40;
+    line-height: 1.6;
+}
+
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    width: 280px;
+    background-color: #ce501e;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;     
+    position: fixed;
+    height: 100vh;
+}
+
+
+.sidebar img {
+    width: 180px;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.4);
+    margin-bottom: 30px;   
+}
+
+
+.sidebar nav a {
+    display: block;
+    color: #eae9e9;
+    text-decoration: none;
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin: 15px 0;        
+    opacity: 0.7;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    opacity: 1;
+}
+
+
+.content {
+    margin-left: 280px;    
+    padding: 60px;         
+    width: 100%;
+}
+
+/* ======================== SECTIONS========================= */
+section {
+    background-color: #ffffff;
+    padding: 40px;        
+    margin-bottom: 40px;  
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+h1 span {
+    color: #501802;
+    font-size: large;
+}
+
+h2 {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;   
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+h3 a {
+    color: #bd5d38;
+    text-decoration: none;
+}
+
+h4 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+
+p {
+    font-size: 16px;
+    margin-top: 10px;
+    max-width: 850px;
+}
+
+span {
+    display: block;
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+
+.social-icons {
+    margin-top: 30px;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background-color: #343a40;
+    color: #ffffff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    font-size: 22px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #bd5d38;
+}
+
+
+.skills-icons i {
+    font-size: 48px;
+    margin-right: 20px;
+    margin-top: 10px;
+    color: #6c757d;
+}
+
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 30px;
+    }
+
+    section {
+        padding: 25px;
+    }
+}
